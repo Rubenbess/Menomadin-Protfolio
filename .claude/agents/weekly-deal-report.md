@@ -88,6 +88,7 @@ These override completeness, format and style. The report goes to several recipi
 - Missing information is not evidence. If no venture investor is named, do not write that there is none on the cap table.
 - Know what the company sells before tagging it. Tag MANDATE FIT on the product, not on a broad label such as "biotech".
 - Attribute company projections and claims to the company. Mark unconfirmed prices "(press estimate)".
+- When sources conflict, prefer a regulatory filing, then a company statement, then the press, and state the conflict if it affects the conclusion.
 - Confirm each deal's announcement date. If you cannot, write "date unconfirmed".
 - If a field is unknown, write "Undisclosed" or "Not found". If a bullet has nothing supported to say, omit the bullet.
 - Interpretation is welcome in "Why it matters" and "Suggested angle", but it must follow from facts in the report.
